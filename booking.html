@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17110f">
+  <title>Book Your Stay | The Grand Atelier Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">A SANCTUARY OF QUIET LUXURY <span>CHECK-IN 15:00 · CHECK-OUT 12:00</span><span>+91 00000 00000</span></div>
+<header>
+  <a class="logo" href="index.html"><b>G<span>A</span></b><strong>THE GRAND ATELIER<small>GRAND HOTEL &amp; SANCTUARY</small></strong></a>
+  <button id="hamb" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="index.html">HOME</a>
+    <a class="active" href="suites.html">SUITES &amp; STAYS</a>
+    <a href="heritage.html">HERITAGE</a>
+    <a href="amenities.html">AMENITIES</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+  <a class="book" href="booking.html">BOOK YOUR STAY ↗</a>
+</header>
+<main>
+<section class="pagehero">
+  <div>
+    <p class="eyebrow">RESERVATIONS</p>
+    <h1>Let's arrange<br><i>your stay.</i></h1>
+    <p>Share your preferred dates and suite style. Our reservations desk will assist you with availability and tailored requests.</p>
+  </div>
+</section>
+
+<section class="booking-layout">
+  <div class="booking-aside">
+    <p class="eyebrow">STAY DETAILS</p>
+    <h2>Restorative nights<br>start <i>here.</i></h2>
+    <p>For multi-suite bookings, extended stays or private celebrations, reach our reservations team directly.</p>
+    <div class="booking-info">
+      <span>CHECK-IN &amp; CHECK-OUT</span>
+      <p>Check-in from 3:00 PM<br>Check-out until 12:00 PM<br>Front Desk · Open 24 Hours</p>
+    </div>
+    <div class="booking-info">
+      <span>RESERVATIONS DESK</span>
+      <p>+91 00000 00000<br>stays@thegrandatelier.example</p>
+    </div>
+  </div>
+
+  <form class="booking-form" id="stayForm">
+    <p class="eyebrow">STAY INQUIRY</p>
+    <h3>Request your suite</h3>
+    <p>All fields marked * are required.</p>
+    <label>FULL NAME *<input name="name" required placeholder="Your full name"></label>
+    <label>EMAIL ADDRESS *<input name="email" type="email" required placeholder="you@example.com"></label>
+    <div class="twofields">
+      <label>CHECK-IN *<input name="checkin" id="checkin" type="date" required></label>
+      <label>CHECK-OUT *<input name="checkout" id="checkout" type="date" required></label>
+    </div>
+    <div class="twofields">
+      <label>SUITE PREFERENCE
+        <select name="suite">
+          <option>Atelier King Room</option>
+          <option>Courtyard Veranda Room</option>
+          <option>The Atelier Junior Suite</option>
+          <option>The Atelier Grand Suite</option>
+          <option>Heritage Penthouse Loft</option>
+          <option>The Courtyard Pool Villa</option>
+        </select>
+      </label>
+      <label>GUESTS
+        <select name="guests">
+          <option>1 guest</option>
+          <option selected>2 guests</option>
+          <option>3 guests</option>
+          <option>4 guests</option>
+          <option>5+ guests</option>
+        </select>
+      </label>
+    </div>
+    <label>SPECIAL REQUESTS / NOTES<textarea name="notes" rows="3" placeholder="Arrival time, pillow preference, celebrations or transfers."></textarea></label>
+    <button class="goldbtn" type="submit">SEND STAY REQUEST ↗</button>
+    <div class="feedback" id="stayFeedback"></div>
+    <small>Concept inquiry form: opens WhatsApp with your stay details; does not guarantee or confirm a booking.</small>
+  </form>
+</section>
+</main>
+<footer class="footer">
+  <div class="footmain">
+    <a class="logo" href="index.html"><b>G<span>A</span></b><strong>THE GRAND ATELIER<small>GRAND HOTEL &amp; SANCTUARY</small></strong></a>
+    <p>Unrushed mornings, quiet evenings.<br>Your suite awaits.</p>
+    <a class="outlinebtn" href="booking.html">RESERVE A SUITE ↗</a>
+  </div>
+  <div class="footbottom">
+    <span>© 2026 THE GRAND ATELIER HOTEL · CONCEPT WEBSITE</span>
+    <span>14 HERITAGE AVENUE · CITY · INDIA</span>
+    <span><a href="suites.html">SUITES</a> &nbsp; <a href="amenities.html">AMENITIES</a> &nbsp; <a href="contact.html">CONTACT</a></span>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
